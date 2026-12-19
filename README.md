@@ -14,7 +14,7 @@
 <!-- LEFT COLUMN: categories -->
 <td width="22%">
 <b>Browse by Category</b><br>
-<sub>━━━━━━━━━━━━━━</sub><br>
+<sub>━━━━━━━━━━</sub><br>
 <b>Code</b> <sub>128</sub><br>
 &nbsp;&nbsp;<a href="#projekty">Repositories</a> <sub>42</sub><br>
 &nbsp;&nbsp;<a href="#projekty">Scripts</a> <sub>31</sub><br>
@@ -46,33 +46,33 @@
 <tr valign="top">
 <td width="25%">
 <img src="./assets/item-1.png" width="100" alt="Pure Sense of Joy" /><br>
-<sub><b>Pure Sense of Joy &amp; Wonder</b><br>UI experiment<br><b>41.94 XP</b></sub>
+<sub><b>Pure Sense of<br>Joy &amp; Wonder</b><br>UI experiment<br><b>41.94 XP</b></sub>
 </td>
 <td width="25%">
 <img src="./assets/item-2.png" width="100" alt="GNOSIS core" /><br>
-<sub><b>&gt;&gt;SPECIAL BUILD* GNOSIS</b><br>core library<br><b>0.91 TOK</b></sub>
+<sub><b>&gt;&gt;SPECIAL<br>BUILD* GNOSIS</b><br>core library<br><b>0.91 TOK</b></sub>
 </td>
 <td width="25%">
 <img src="./assets/item-3.png" width="100" alt="sense of belonging" /><br>
-<sub><b>sense of belonging [link]</b><br>personal site · 1 yr uptime<br><b>11.31 hrs</b></sub>
+<sub><b>sense of<br>belonging [link]</b><br>site · 1 yr up<br><b>11.31 hrs</b></sub>
 </td>
 <td width="25%">
 <img src="./assets/item-4.png" width="100" alt="Source Code Library" /><br>
-<sub><b>Source Code Library (1–10)</b><br>snippet archive<br><b>7.52 TOK</b></sub>
+<sub><b>Source Code<br>Library (1–10)</b><br>snippet archive<br><b>7.52 TOK</b></sub>
 </td>
 </tr>
 <tr valign="top">
 <td width="25%">
 <img src="./assets/item-5.png" width="100" alt="End of Ends" /><br>
-<sub><b>End of Ends Exp (100%)</b><br>game prototype · beta<br><b>190.12 XP</b></sub>
+<sub><b>End of Ends<br>Exp (100%)</b><br>prototype · beta<br><b>190.12 XP</b></sub>
 </td>
 <td width="25%">
 <img src="./assets/item-6.png" width="100" alt="Salvation build notes" /><br>
-<sub><b>Salvation; build notes</b><br>docs &amp; devlogs<br><b>6.18 hrs</b></sub>
+<sub><b>Salvation;<br>build notes</b><br>docs &amp; devlogs<br><b>6.18 hrs</b></sub>
 </td>
 <td width="25%">
 <img src="./assets/item-7.png" width="100" alt="High Vibration 3D" /><br>
-<sub><b>High Vibration 3D/5D</b><br>WebGL scenes<br><b>67.32 XP</b></sub>
+<sub><b>High Vibration<br>3D/5D</b><br>WebGL scenes<br><b>67.32 XP</b></sub>
 </td>
 <td width="25%">
 <img src="./assets/item-8.png" width="100" alt="TELEPATHY" /><br>
@@ -86,12 +86,12 @@
 <b>News</b><br>
 <sub>━━━━━━━━━━</sub><br>
 <sub>
-• <a href="https://github.com/yyyyyyyxc">A brand new look for witheredrose!</a><br><br>
-• GNOSIS core v0.9 released<br><br>
-• Archiving old prototypes<br><br>
-• The shader that keeps on giving<br><br>
-• Who's your favorite build?<br><br>
-• Acknowledging contributors
+• <a href="https://github.com/yyyyyyyxc">A brand new look<br>for witheredrose!</a><br><br>
+• GNOSIS core<br>v0.9 released<br><br>
+• Archiving old<br>prototypes<br><br>
+• The shader that<br>keeps on giving<br><br>
+• Who's your<br>favorite build?<br><br>
+• Acknowledging<br>contributors
 </sub>
 <br><br>
 <b>Contact</b><br>
