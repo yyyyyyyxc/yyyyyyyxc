@@ -1,111 +1,49 @@
-<!-- witheredrose: retro Web 1.0 catalog aesthetic. Purely visual / artistic concept. -->
 <p align="center">
   <a href="https://github.com/yyyyyyyxc">
-    <img src="./assets/witheredrose-header.png" width="100%" alt="witheredrose, an archive of withered experiments" />
+    <img src="./assets/witheredrose-header.png" width="100%" alt="witheredrose, anonymous archive" />
   </a>
 </p>
+
+<p align="center">
+  <a href="https://github.com/yyyyyyyxc?tab=repositories">
+    <img src="./assets/sheet-catalog.png" width="100%" alt="witheredrose Specimen Sheet No. 01: category index, contact sheet of eight specimens WR-01 to WR-08, news and contact" />
+  </a>
+</p>
+
 <p align="center">
   <sub>
-    <b>yyyyyyyxc</b> &nbsp;·&nbsp; messages <b>0</b> &nbsp;·&nbsp; builds <b>8</b> &nbsp;·&nbsp; balance <b>110.00 XP</b> &nbsp;·&nbsp; <i>a few words from the gardener</i>
+    <a href="#wr-01">WR-01 Joy</a> ·
+    <a href="#wr-02">WR-02 GNOSIS</a> ·
+    <a href="#wr-03">WR-03 Belonging</a> ·
+    <a href="#wr-04">WR-04 Library</a> ·
+    <a href="#wr-05">WR-05 Ends</a> ·
+    <a href="#wr-06">WR-06 Notes</a> ·
+    <a href="#wr-07">WR-07 3D/5D</a> ·
+    <a href="#wr-08">WR-08 Telepathy</a>
   </sub>
 </p>
-<table width="100%">
-<tr valign="top">
-<!-- LEFT COLUMN: categories -->
-<td width="22%">
-<b>Browse by Category</b><br>
-<sub>━━━━━━━━━━</sub><br>
-<b>Code</b> <sub>128</sub><br>
-&nbsp;&nbsp;<a href="#projekty">Repositories</a> <sub>42</sub><br>
-&nbsp;&nbsp;<a href="#projekty">Scripts</a> <sub>31</sub><br>
-&nbsp;&nbsp;<a href="#projekty">CLI tools</a> <sub>12</sub><br>
-&nbsp;&nbsp;<a href="#projekty">Shaders</a> <sub>9</sub><br>
-&nbsp;&nbsp;<a href="#projekty">Game prototypes</a> <sub>7</sub><br>
-<b>Design</b> <sub>64</sub><br>
-&nbsp;&nbsp;UI mockups <sub>23</sub><br>
-&nbsp;&nbsp;Pixel &amp; textures <sub>18</sub><br>
-&nbsp;&nbsp;3D scenes <sub>11</sub><br>
-&nbsp;&nbsp;Typography <sub>6</sub><br>
-<b>Stack</b> <sub>5</sub><br>
-&nbsp;&nbsp;Python<br>
-&nbsp;&nbsp;TypeScript<br>
-&nbsp;&nbsp;Rust<br>
-&nbsp;&nbsp;Luau<br>
-&nbsp;&nbsp;GLSL<br>
-<b>Archive</b> <sub>153</sub><br>
-&nbsp;&nbsp;Notes <sub>27</sub><br>
-&nbsp;&nbsp;Dead experiments <sub>15</sub><br>
-&nbsp;&nbsp;Changelogs <sub>9</sub><br>
-<br>
-<img src="./assets/gnosis-orb.png" width="120" alt="GNOSIS orb" />
-</td>
-<!-- MIDDLE COLUMN: 4x2 project grid -->
-<td width="58%">
-<a name="projekty"></a>
-<table width="100%">
-<tr valign="top">
-<td width="25%">
-<img src="./assets/item-1.png" width="100" alt="Pure Sense of Joy" /><br>
-<sub><b>Pure Sense of<br>Joy &amp; Wonder</b><br>UI experiment<br><b>41.94 XP</b></sub>
-</td>
-<td width="25%">
-<img src="./assets/item-2.png" width="100" alt="GNOSIS core" /><br>
-<sub><b>&gt;&gt;SPECIAL<br>BUILD* GNOSIS</b><br>core library<br><b>0.91 TOK</b></sub>
-</td>
-<td width="25%">
-<img src="./assets/item-3.png" width="100" alt="sense of belonging" /><br>
-<sub><b>sense of<br>belonging [link]</b><br>site · 1 yr up<br><b>11.31 hrs</b></sub>
-</td>
-<td width="25%">
-<img src="./assets/item-4.png" width="100" alt="Source Code Library" /><br>
-<sub><b>Source Code<br>Library (1–10)</b><br>snippet archive<br><b>7.52 TOK</b></sub>
-</td>
-</tr>
-<tr valign="top">
-<td width="25%">
-<img src="./assets/item-5.png" width="100" alt="End of Ends" /><br>
-<sub><b>End of Ends<br>Exp (100%)</b><br>prototype · beta<br><b>190.12 XP</b></sub>
-</td>
-<td width="25%">
-<img src="./assets/item-6.png" width="100" alt="Salvation build notes" /><br>
-<sub><b>Salvation;<br>build notes</b><br>docs &amp; devlogs<br><b>6.18 hrs</b></sub>
-</td>
-<td width="25%">
-<img src="./assets/item-7.png" width="100" alt="High Vibration 3D" /><br>
-<sub><b>High Vibration<br>3D/5D</b><br>WebGL scenes<br><b>67.32 XP</b></sub>
-</td>
-<td width="25%">
-<img src="./assets/item-8.png" width="100" alt="TELEPATHY" /><br>
-<sub><b>TELEPATHY</b><br>CLI / daemon<br><b>12.00 TOK</b></sub>
-</td>
-</tr>
-</table>
-</td>
-<!-- RIGHT COLUMN: news + contacts -->
-<td width="20%">
-<b>News</b><br>
-<sub>━━━━━━━━━━</sub><br>
-<sub>
-• <a href="https://github.com/yyyyyyyxc">A brand new look<br>for witheredrose!</a><br><br>
-• GNOSIS core<br>v0.9 released<br><br>
-• Archiving old<br>prototypes<br><br>
-• The shader that<br>keeps on giving<br><br>
-• Who's your<br>favorite build?<br><br>
-• Acknowledging<br>contributors
-</sub>
-<br><br>
-<b>Contact</b><br>
-<sub>━━━━━━━━━━</sub><br>
-<sub>
-• <a href="https://github.com/yyyyyyyxc">GitHub</a><br>
-• <a href="https://github.com/yyyyyyyxc?tab=repositories">Repositories</a><br>
-</sub>
-</td>
-</tr>
-</table>
-<p align="center">
-  <sub>
-    🥀 <i>witheredrose is a purely visual, artistic concept: a nostalgic Web 1.0 catalog aesthetic.<br>
-    Nothing here is for sale. “Prices” (XP / TOK / hrs) are fictional and only describe effort spent on each project.</i>
-  </sub>
-</p>
+
+### Specimen index
+
+<a name="wr-01"></a>**WR-01** · Pure Sense of Joy · UI experiment · 41.94 XP<br>
+<a name="wr-02"></a>**WR-02** · GNOSIS · core library · 0.91 TOK<br>
+<a name="wr-03"></a>**WR-03** · sense of belonging · personal site · 11.31 hrs<br>
+<a name="wr-04"></a>**WR-04** · Source Code Library · snippet archive · 7.52 TOK<br>
+<a name="wr-05"></a>**WR-05** · End of Ends Exp · game prototype · 190.12 XP<br>
+<a name="wr-06"></a>**WR-06** · Build Notes · docs & devlogs · 6.18 hrs<br>
+<a name="wr-07"></a>**WR-07** · 3D/5D Scenes · WebGL · 67.32 XP<br>
+<a name="wr-08"></a>**WR-08** · TELEPATHY · CLI / daemon · 12.00 TOK
+
+<details>
+<summary><sub>index / direct links (plain text fallback)</sub></summary>
+
+- **Code:** Repositories · 42 · Scripts · 31 · CLI tools · 12 · Shaders · 9 · Game prototypes · 7
+- **Design:** UI mockups · 23 · Pixel & textures · 18 · 3D scenes · 11 · Typography · 6
+- **Stack:** Python · TypeScript · Rust · Luau · GLSL
+- **Archive:** Notes · 27 · Dead experiments · 15 · Changelogs · 9
+- **News:** A brand new look for witheredrose · GNOSIS core v0.9 released · Archiving old prototypes · The shader that keeps on giving · Acknowledging contributors
+- **Contact:** [GitHub](https://github.com/yyyyyyyxc) · [Repositories](https://github.com/yyyyyyyxc?tab=repositories)
+
+</details>
+
+<p align="center"><sub>🥀 <i>witheredrose is a purely visual, artistic concept. Nothing here is for sale; XP / TOK / hrs are fictional measures of effort.</i></sub></p>
