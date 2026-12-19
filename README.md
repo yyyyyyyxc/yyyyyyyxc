@@ -37,7 +37,7 @@
 &nbsp;&nbsp;Dead experiments <sub>15</sub><br>
 &nbsp;&nbsp;Changelogs <sub>9</sub><br>
 <br>
-<img src="./assets/gnosis-orb.png" width="100%" alt="GNOSIS orb" />
+<img src="./assets/gnosis-orb.png" width="150" alt="GNOSIS orb" />
 </td>
 <!-- MIDDLE COLUMN: 4x2 project grid -->
 <td width="58%">
@@ -45,37 +45,37 @@
 <table width="100%">
 <tr valign="top">
 <td width="25%">
-<img src="./assets/item-1.png" width="100%" alt="Pure Sense of Joy" /><br>
+<img src="./assets/item-1.png" width="120" alt="Pure Sense of Joy" /><br>
 <sub><b>Pure Sense of Joy &amp; Wonder</b><br>UI experiment<br><b>41.94 XP</b></sub>
 </td>
 <td width="25%">
-<img src="./assets/item-2.png" width="100%" alt="GNOSIS core" /><br>
+<img src="./assets/item-2.png" width="120" alt="GNOSIS core" /><br>
 <sub><b>&gt;&gt;SPECIAL BUILD* GNOSIS</b><br>core library<br><b>0.91 TOK</b></sub>
 </td>
 <td width="25%">
-<img src="./assets/item-3.png" width="100%" alt="sense of belonging" /><br>
+<img src="./assets/item-3.png" width="120" alt="sense of belonging" /><br>
 <sub><b>sense of belonging [link]</b><br>personal site · 1 yr uptime<br><b>11.31 hrs</b></sub>
 </td>
 <td width="25%">
-<img src="./assets/item-4.png" width="100%" alt="Source Code Library" /><br>
+<img src="./assets/item-4.png" width="120" alt="Source Code Library" /><br>
 <sub><b>Source Code Library (1–10)</b><br>snippet archive<br><b>7.52 TOK</b></sub>
 </td>
 </tr>
 <tr valign="top">
 <td width="25%">
-<img src="./assets/item-5.png" width="100%" alt="End of Ends" /><br>
+<img src="./assets/item-5.png" width="120" alt="End of Ends" /><br>
 <sub><b>End of Ends Exp (100%)</b><br>game prototype · beta<br><b>190.12 XP</b></sub>
 </td>
 <td width="25%">
-<img src="./assets/item-6.png" width="100%" alt="Salvation build notes" /><br>
+<img src="./assets/item-6.png" width="120" alt="Salvation build notes" /><br>
 <sub><b>Salvation; build notes</b><br>docs &amp; devlogs<br><b>6.18 hrs</b></sub>
 </td>
 <td width="25%">
-<img src="./assets/item-7.png" width="100%" alt="High Vibration 3D" /><br>
+<img src="./assets/item-7.png" width="120" alt="High Vibration 3D" /><br>
 <sub><b>High Vibration 3D/5D</b><br>WebGL scenes<br><b>67.32 XP</b></sub>
 </td>
 <td width="25%">
-<img src="./assets/item-8.png" width="100%" alt="TELEPATHY" /><br>
+<img src="./assets/item-8.png" width="120" alt="TELEPATHY" /><br>
 <sub><b>TELEPATHY</b><br>CLI / daemon<br><b>12.00 TOK</b></sub>
 </td>
 </tr>
