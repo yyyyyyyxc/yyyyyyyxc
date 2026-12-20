@@ -1,20 +1,30 @@
 ```text
-          .
-        ( @ )
-         \ /
-          |   _
-          |  /_)
-          | /
-    ,     |/
-   (_)  __|__
+           .-~-.
+        .-'  _  '-.
+       (   .' '.   )
+       |\ ( @@@ ) /|
+       | '.'---'.' |
+        \   '-'   /
+         '._____.'
+            \ /        '
+             |
+     .--.    |      .
+    (    '-. |
+     '--.._ '|
+             |    _.--.
+             | .-'    )
+             |'  _.--'
+             |
+    ,        |        .
+  ~~~~~~~~~~~~~~~~~~~~~~~
 
-     witheredrose
+       witheredrose
 ```
 
-> What remains is kept.
+> What remains is kept.\
 > The rest was never meant to last.
 
-A quiet archive for work worth keeping.
+A quiet archive for work worth keeping.\
 Nothing loud, nothing hurried, only what still holds its shape after the bloom is gone.
 
 ---
