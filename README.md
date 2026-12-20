@@ -1,44 +1,17 @@
+# witheredrose
+
+A quiet archive for work worth keeping.
+
 ```text
-           .-~-.
-        .-'  _  '-.
-       (   .' '.   )
-       |\ ( @@@ ) /|
-       | '.'---'.' |
-        \   '-'   /
-         '._____.'
-            \ /        '
-             |
-     .--.    |      .
-    (    '-. |
-     '--.._ '|
-             |    _.--.
-             | .-'    )
-             |'  _.--'
-             |
-    ,        |        .
-  ~~~~~~~~~~~~~~~~~~~~~~~
-
-       witheredrose
+ARCHIVE ── witheredrose
+─────────────────────────────────
+fond     personal
+record   001
+holds    work · notes · traces
 ```
-
-> What remains is kept.\
-> The rest was never meant to last.
-
-A quiet archive for work worth keeping.\
-Nothing loud, nothing hurried, only what still holds its shape after the bloom is gone.
-
----
 
 ### index
 
 Everything kept here rests in the [repository list](https://github.com/witheredrose?tab=repositories).
 
----
-
-### address
-
-`origin` &nbsp;&nbsp; [github.com/witheredrose](https://github.com/witheredrose)
-
----
-
-<sub>dried, not gone.</sub>
+[github.com/witheredrose](https://github.com/witheredrose)
