@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="240" viewBox="0 0 1100 240" role="img" aria-label="yyyyyyyxc — systems, ciphers and Roblox tooling, from Kyoto">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17130f"/>
+      <stop offset="0.55" stop-color="#110e0b"/>
+      <stop offset="1" stop-color="#0c0a08"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.18" cy="0.42" r="0.9">
+      <stop offset="0" stop-color="#9d3b31" stop-opacity="0.22"/>
+      <stop offset="0.5" stop-color="#9d3b31" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#9d3b31" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+    </filter>
+  </defs>
+
+  <rect width="1100" height="240" fill="url(#bg)"/>
+  <rect width="1100" height="240" fill="url(#glow)"/>
+  <rect width="1100" height="240" fill="#000" filter="url(#grain)"/>
+
+  <!-- cracked baseline rule -->
+  <path d="M60 158 H520 M548 158 H612 M636 158 H1040" stroke="#9d3b31" stroke-width="2" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M60 158 H1040" stroke="#c7a867" stroke-width="1" stroke-opacity="0.18" stroke-dasharray="2 9"/>
+
+  <text x="58" y="112" font-family="'Courier New', ui-monospace, monospace" font-size="62" font-weight="700" letter-spacing="2" fill="#cbb173">yyyyyyyxc</text>
+  <text x="62" y="148" font-family="'Courier New', ui-monospace, monospace" font-size="19" letter-spacing="4" fill="#8f8574">WITHEREDROSE &#183; KYOTO</text>
+
+  <text x="60" y="196" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#d6cab4">systems &#183; ciphers &#183; roblox tooling</text>
+
+  <!-- faint 3301 watermark, right side -->
+  <text x="1040" y="206" text-anchor="end" font-family="'Courier New', ui-monospace, monospace" font-size="15" letter-spacing="6" fill="#9d3b31" fill-opacity="0.55">3301</text>
+</svg>

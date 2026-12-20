@@ -1,28 +1,20 @@
 <p align="center">
-  <img src="./assets/profile-ledger.svg" width="1100" alt="witheredrose — a weathered parchment ledger on charcoal: the witheredrose mark over a dried-red rule, three project records (Liber Primus Investigator, Roblox Spawn Protection, DataStore Structure Template), a dried-red wax seal reading 3301, and the line: dried, not gone.">
+  <img src="./assets/banner.svg" width="900" alt="yyyyyyyxc — systems, ciphers and Roblox tooling, from Kyoto">
 </p>
 
-### selected work
+I'm **yyyyyyyxc**, a developer based in Kyoto building under [WitheredRose](https://github.com/yyyyyyyxc?tab=repositories). I mostly work low to the metal — networking in Go, game systems in Luau — with a long-running side interest in classical ciphers and the Cicada 3301 puzzles.
 
-`REC 001` &nbsp; **[Liber Primus Investigator](https://github.com/yyyyyyyxc/Liber-Primus-Investigator3301)**  
-Windows tool for studying Liber Primus and other Cicada 3301 ciphers: frequency and gematria analysis, LSB extraction, brute force.  
-<sub>win32 · updated 2026-05</sub>
+Most of what I publish is small and self-contained: a tool that does one thing, or a module you can drop into a project.
 
-`REC 002` &nbsp; **[Roblox Spawn Protection](https://github.com/yyyyyyyxc/Roblox-Spawn-Protection)**  
-Luau server module that spawns players around the arena centre under a two-second ForceField.  
-<sub>luau · updated 2026-11</sub>
+### What I'm building
 
-`REC 003` &nbsp; **[DataStore Structure Template](https://github.com/yyyyyyyxc/roblox-datastore-structure-template)**  
-Typed Luau schema for saved player data: currency, levels, battle pass, stats, inventory and weapon upgrades.  
-<sub>luau · updated 2026-11</sub>
+- **[Liber Primus Investigator](https://github.com/yyyyyyyxc/Liber-Primus-Investigator3301)** — a tool for analyzing the Liber Primus and other Cicada 3301 ciphertexts: frequency and gematria analysis, pattern search, brute force.
+- **[GhostRelay](https://github.com/yyyyyyyxc/GhostRelay)** `Go` — a decentralized peer-to-peer framework built on libp2p with no central servers. Security research.
+- **[Roblox Spawn Protection](https://github.com/yyyyyyyxc/Roblox-Spawn-Protection)** `Luau` — server module that spawns players around the arena centre under a short ForceField.
+- **[DataStore Structure Template](https://github.com/yyyyyyyxc/roblox-datastore-structure-template)** `Luau` — a typed schema for saved player data: currency, levels, battle pass, stats, inventory and weapon upgrades.
 
----
+### Tools of the trade
 
-**current focus** · Roblox game systems written in Luau — spawn rules and typed saved-data schemas.
+`Go` · `Luau` · `Python` · `TypeScript`
 
-> what remains is kept.\
-> the rest was never meant to last.
-
----
-
-<sub>[repositories](https://github.com/yyyyyyyxc?tab=repositories) · kyoto · witheredrose — dried, not gone.</sub>
+<sub>More in my [repositories](https://github.com/yyyyyyyxc?tab=repositories).</sub>
